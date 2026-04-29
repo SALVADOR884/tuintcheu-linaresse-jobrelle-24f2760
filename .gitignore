@@ -1,0 +1,5 @@
+cd ~/Documents/scholartrack
+echo "venv/
+__pycache__/
+*.pyc
+data.csv" > .gitignore

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Analyses - ScholarTrack</title>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <style>
+        body{font-family:sans-serif;background:#f5f7fa;margin:0}
+        .nav{background:white;padding:15px 30px;box-shadow:0 2px 10px rgba(0,0,0,.1);display:flex;justify-content:space-between}
+        .nav a{color:#555;text-decoration:none;margin-left:20px}
+        .nav .logo{font-weight:bold;color:#1a237e;font-size:1.2rem}
+        .container{max-width:1400px;margin:0 auto;padding:20px}
+        .stats{display:grid;grid-template-columns:repeat(5,1fr);gap:15px;margin-bottom:20px;text-align:center}
+        .st{background:white;padding:15px;border-radius:10px}
+        .st .v{font-size:2rem;font-weight:bold;color:#1a237e}
+        .grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+        .chart{background:white;padding:15px;border-radius:10px}
+        .chart h3{font-size:.9rem;margin-bottom:10px}
+        .ct{width:100%;height:300px}
+        @media(max-width:768px){.grid{grid-template-columns:1fr}}
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="logo">🏫 ScholarTrack - Analyses</div>
+        <div><a href="/">Accueil</a><a href="/collecte">Collecte</a><a href="/analyses">Analyses</a></div>
+    </div>
+    <div class="container">
+        <div class="stats">
+            <div class="st"><div class="v">{{ stats.nb }}</div><div>Élèves</div></div>
+            <div class="st"><div class="v">{{ stats.moy }}</div><div>Moyenne</div></div>
+            <div class="st"><div class="v">{{ stats.reussite }}%</div><div>Réussite</div></div>
+            <div class="st"><div class="v">{{ stats.absent }}</div><div>Absences</div></div>
+            <div class="st"><div class="v">{{ stats.etude }}h</div><div>Étude</div></div>
+        </div>
+        <div class="grid">
+            <div class="chart"><h3>📈 1. Étude vs Moyenne</h3><div id="c1" class="ct"></div></div>
+            <div class="chart"><h3>🧩 2. K-Means</h3><div id="c2" class="ct"></div></div>
+            <div class="chart"><h3>🔬 3. ACP</h3><div id="c3" class="ct"></div></div>
+            <div class="chart"><h3>📊 4. Facteurs</h3><div id="c4" class="ct"></div></div>
+            <div class="chart"><h3>📦 5. Régions</h3><div id="c5" class="ct"></div></div>
+            <div class="chart"><h3>🔗 6. Corrélation</h3><div id="c6" class="ct"></div></div>
+            <div class="chart"><h3>📊 7. Distribution</h3><div id="c7" class="ct"></div></div>
+            <div class="chart"><h3>👨‍👩‍👧 8. Parents</h3><div id="c8" class="ct"></div></div>
+        </div>
+    </div>
+    <script>
+        Plotly.newPlot('c1', {{ graphs.g1 | safe }}.data, {{ graphs.g1 | safe }}.layout);
+        Plotly.newPlot('c2', {{ graphs.g2 | safe }}.data, {{ graphs.g2 | safe }}.layout);
+        Plotly.newPlot('c3', {{ graphs.g3 | safe }}.data, {{ graphs.g3 | safe }}.layout);
+        Plotly.newPlot('c4', {{ graphs.g4 | safe }}.data, {{ graphs.g4 | safe }}.layout);
+        Plotly.newPlot('c5', {{ graphs.g5 | safe }}.data, {{ graphs.g5 | safe }}.layout);
+        Plotly.newPlot('c6', {{ graphs.g6 | safe }}.data, {{ graphs.g6 | safe }}.layout);
+        Plotly.newPlot('c7', {{ graphs.g7 | safe }}.data, {{ graphs.g7 | safe }}.layout);
+        Plotly.newPlot('c8', {{ graphs.g8 | safe }}.data, {{ graphs.g8 | safe }}.layout);
+    </script>
+</body>
+</html>

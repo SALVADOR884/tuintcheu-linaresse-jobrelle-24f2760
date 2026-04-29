@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>ScholarTrack</title>
+    <style>
+        body{font-family:sans-serif;background:linear-gradient(135deg,#1a237e,#283593);min-height:100vh;margin:0;color:white}
+        .container{max-width:800px;margin:0 auto;padding:40px 20px;text-align:center}
+        h1{font-size:3rem;margin-bottom:10px}
+        .badge{background:rgba(255,255,255,.2);padding:8px 20px;border-radius:30px;display:inline-block;margin-bottom:30px}
+        .card{background:white;color:#333;border-radius:20px;padding:30px;text-align:left}
+        .card h2{color:#1a237e}
+        .box{background:#e8eaf6;padding:20px;border-radius:15px;border-left:5px solid #1a237e;margin:20px 0;line-height:1.6}
+        .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;text-align:center;margin:20px 0}
+        .st{padding:15px}.st .v{font-size:2.5rem;font-weight:bold;color:#1a237e}
+        .btn{display:inline-block;padding:15px 30px;border-radius:50px;text-decoration:none;font-weight:bold;margin:10px;font-size:1.1rem}
+        .btn-p{background:#1a237e;color:white}.btn-s{background:white;color:#1a237e;border:2px solid #1a237e}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏫 ScholarTrack</h1>
+        <p>Suivi et Analyse des Performances Scolaires</p>
+        <div class="badge">INF 232 EC2</div>
+        <div class="card">
+            <h2>🇨🇲 Contexte</h2>
+            <div class="box">Le système éducatif camerounais produit des milliers de données chaque année. Cette application utilise l'IA pour analyser les facteurs de réussite scolaire.</div>
+            <div class="stats">
+                <div class="st"><div class="v">{{ nb }}</div><div>Élèves</div></div>
+                <div class="st"><div class="v" style="color:#2ecc71">{{ admis }}</div><div>Admis</div></div>
+                <div class="st"><div class="v" style="color:#e74c3c">{{ echec }}</div><div>Échec</div></div>
+            </div>
+            <div style="text-align:center">
+                <a href="/collecte" class="btn btn-p">➕ Nouvel élève</a>
+                <a href="/analyses" class="btn btn-s">📊 Voir les analyses</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

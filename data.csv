@@ -1,0 +1,21 @@
+nom,region,sexe,age,classe,moyenne,absent,etude,distance,repas,parents,id,reussite
+Fouda Jean,Centre,M,14,3e,12.5,5,8,2,3,Université,1,Admis
+Biya Marie,Centre,F,13,4e,14.0,2,12,1,3,Université,2,Admis
+Nkono Paul,Littoral,M,15,3e,9.0,15,4,8,2,Primaire,3,Échec
+Essomba Lucie,Ouest,F,12,5e,13.5,3,10,3,3,Secondaire,4,Admis
+Mballa David,Nord,M,16,2nde,8.0,20,2,12,1,Aucun,5,Échec
+Ngono Rose,Sud,F,14,3e,15.5,1,15,1,3,Université,6,Admis
+Zambo Ali,Extreme-Nord,M,15,2nde,7.5,25,1,15,1,Aucun,7,Échec
+Meka Sylvie,Centre,F,13,4e,11.0,8,6,4,2,Secondaire,8,Admis
+Eyango Marc,Littoral,M,14,3e,10.5,10,5,5,2,Secondaire,9,Admis
+Toko Amina,Nord-Ouest,F,16,1ere,16.0,0,18,2,3,Université,10,Admis
+Bello Issa,Sud-Ouest,M,12,5e,12.0,6,7,3,2,Primaire,11,Admis
+Ngo Mba,Est,F,15,2nde,9.5,12,3,10,1,Primaire,12,Échec
+Mfomo Pierre,Adamaoua,M,13,4e,11.5,7,8,6,2,Secondaire,13,Admis
+Onguene Esther,Centre,F,14,3e,13.0,4,9,2,3,Université,14,Admis
+Atangana Serge,Littoral,M,17,Tle,14.5,2,14,1,3,Université,15,Admis
+Ntolo Alice,Ouest,F,12,5e,10.0,9,5,7,2,Primaire,16,Admis
+Etoundi Oscar,Nord,M,15,2nde,8.5,18,2,14,1,Aucun,17,Échec
+Mbarga Julie,Sud,F,13,4e,12.5,5,7,3,2,Secondaire,18,Admis
+Ebah Michel,Extreme-Nord,M,16,1ere,10.5,11,6,8,2,Secondaire,19,Admis
+Mvondo Yvette,Centre,F,17,Tle,15.0,1,16,1,3,Université,20,Admis
