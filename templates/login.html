@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Connexion - ScholarTrack</title>
+    <style>
+        body{font-family:sans-serif;background:linear-gradient(135deg,#1a237e,#283593);min-height:100vh;display:flex;align-items:center;justify-content:center;margin:0}
+        .login-box{background:white;padding:40px;border-radius:20px;width:350px;text-align:center}
+        h2{color:#1a237e}
+        input{width:100%;padding:12px;margin:10px 0;border:2px solid #e0e0e0;border-radius:8px;font-size:1rem}
+        input:focus{outline:none;border-color:#1a237e}
+        button{width:100%;padding:14px;background:#1a237e;color:white;border:none;border-radius:8px;font-size:1.1rem;cursor:pointer;margin-top:10px}
+        .error{color:#e74c3c;margin:10px 0}
+        .back{display:block;margin-top:15px;color:#555;text-decoration:none}
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>🔐 Connexion</h2>
+        <p>Accès réservé au personnel</p>
+        {% if error %}<p class="error">{{ error }}</p>{% endif %}
+        <form method="POST">
+            <input type="text" name="username" placeholder="Nom d'utilisateur" required>
+            <input type="password" name="password" placeholder="Mot de passe" required>
+            <button type="submit">Se connecter</button>
+        </form>
+        <a href="/" class="back">← Retour à l'accueil</a>
+        <p style="font-size:0.8rem;color:#999;margin-top:20px">admin / admin123</p>
+    </div>
+</body>
+</html>

@@ -1,7 +1,6 @@
-Flask
-pandas
-numpy
-scikit-learn
-plotly
-statsmodels
-gunicorn
+Flask==2.3.0
+numpy==1.24.0
+scikit-learn==1.3.0
+plotly==5.15.0
+statsmodels==0.14.0
+gunicorn==20.1.0
